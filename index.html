@@ -1,9 +1,7 @@
-
 const express = require("express")
 const app = express()
 const cors = require("cors")
 const { Pool } = require("pg")
-
 const pool = new Pool({
     host: process.env.DB_HOST,
     port: process.env.DB_PORT,
@@ -11,43 +9,11 @@ const pool = new Pool({
     user: process.env.DB_USERNAME,
     password: process.env.DB_PASSWORD
 })
-
 app.use(cors())
 app.use(express.json())
 app.use(express.urlencoded({ extended: true }))
-
 let count = 0
-
 app.get("/", (req, res) => {
     res.send("Backend is working")
 })
-
-app.post("/add", (req, res) => {
-    count++
-
-    res.json({
-        count: count
-    })
-})
-
-// Database connection test
-app.get("/test-db", async (req, res) => {
-    try {
-        const result = await pool.query("SELECT NOW()")
-
-        res.json({
-            message: "Database connection successful!",
-            databaseTime: result.rows[0].now
-        })
-
-    } catch (error) {
-        console.error("Database connection error:", error)
-
-        res.status(500).json({
-            message: "Database connection failed",
-            error: error.message
-        })
-    }
-})
-
 app.listen(process.env.PORT || 8000, "0.0.0.0")
