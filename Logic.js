@@ -7,7 +7,7 @@ canvas.style.border = "1px solid black"
 class Player{
 constructor(x,y,vy,size,color){
 Object.assign(this, {
-x,y,vy,size,color
+x,y,vy,size,color,grounded:false
 });
     }
     draw(){
@@ -15,9 +15,12 @@ x,y,vy,size,color
     pen.fillRect(this.x,this.y,this.size,this.size)
         }
     gravity(){
+        if(!this.grounded){
         this.vy++
         this.y += this.vy
+        }
         if(this.y >= CS - this.size){
+            this.grounded = true
             this.vy = 0
             this.y = CS - this.size
             }
