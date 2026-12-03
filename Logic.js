@@ -3,8 +3,9 @@ const canvas = document.getElementById("canvas");
 let pen = canvas.getContext("2d");
 canvas.width = CS;
 canvas.height = CS;
+canvas.style.border = "1px solid black"
 class Player{
-constructor(x,y,vy,color,size){
+constructor(x,y,vy,size,color){
 Object.assign(this, {
 x,y,vy,size,color
 });
