@@ -17,6 +17,10 @@ x,y,vy,size,color
     gravity(){
         this.vy++
         this.y += this.vy
+        if(this.y >= CS - this.size){
+            this.vy = 0
+            this.y = CS - this.size
+            }
         }
 }
 const players = [
