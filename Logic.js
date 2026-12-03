@@ -1,11 +1,13 @@
 const CS = 512;
 const canvas = document.getElementById("canvas");
 let pen = canvas.getContext("2d");
+canvas.width = CS;
+canvas.height = CS;
 class Player{
 constructor(x,y,vy,color,size){
-object.this{
-x,y,color,size
-}
+object.assign(this, {
+x,y,vycolor,size
+});
     }
     draw(){
     pen.fillStyle = this.color
