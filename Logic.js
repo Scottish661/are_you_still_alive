@@ -17,5 +17,17 @@ x,y,vy,color,size
         this.vy++
         this.y += this.vy
         }
-     
 }
+const players = [
+    new Player(10,10,10,"red",10)
+    
+    ]
+function loop(){
+pen.clearRect(0,0,CS,CS)
+players.forEach(Player => {
+Player.draw()
+Player.gravity()
+    });
+requestAnimationFrame(loop)
+};
+loop();
