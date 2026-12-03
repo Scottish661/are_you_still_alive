@@ -7,7 +7,7 @@ canvas.style.border = "1px solid black"
 class player{
 constructor(x,y,vy,size,health,color){
 Object.assign(this,{
-x,y,vy,size,health,alive: true,color
+x,y,vy,size,health,alive: true,immortal: true,color
     })};
 draw(){
 pen.fillStyle = this.color;
@@ -23,7 +23,7 @@ this.vy = 0
 this.y = CS - this.size
     }}
 death(){
-if(this.health <= 0){
+if(!this.immortal && this.health <= 0){
     this.alive = false
     }}};
 const players = [
