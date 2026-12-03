@@ -20,7 +20,7 @@ x,y,vy,size,color
         }
 }
 const players = [
-    new Player(10,10,10,20,"red")
+    new Player(10,10,10,50,"red")
     
     ]
 function loop(){
