@@ -6,7 +6,7 @@ canvas.height = CS;
 class Player{
 constructor(x,y,vy,color,size){
 Object.assign(this, {
-x,y,vy,color,size
+x,y,vy,size,color
 });
     }
     draw(){
@@ -19,7 +19,7 @@ x,y,vy,color,size
         }
 }
 const players = [
-    new Player(10,10,10,"red",10)
+    new Player(10,10,10,20,"red")
     
     ]
 function loop(){
