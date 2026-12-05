@@ -12,9 +12,21 @@ function movetime(){
     }
 function submit(){
 let num1 = numbers[Math.floor(Math.random() * numbers.length)];
-let operator = operators[Math.random() * operators.length)];
+let operator = operators[Math.floor(Math.random() * operators.length)];
 let num2 = numbers[Math.floor(Math.random() * numbers.length)];
-let sum = num1 operator num2
+let sum; 
+if(operator === "/"){
+sum = num1 / num2
+    }
+else if(operator ==="+"){
+sum = num1 + num2    
+    }
+else if(operator ==="*"){
+sum = num1 * num2    
+    }
+else if(operator ==="-"){
+sum = num1 - num2    
+    }
 h.textContent = `${sum}`
 if(answer && time > 0){
     points++
