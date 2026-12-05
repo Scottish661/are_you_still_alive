@@ -1,19 +1,27 @@
 const h = document.querySelector("#h");
 const button = document.querySelector("button");
+const answer = document.querySelector("input").value;
 button.style.touchAction = "manipulation";
-let count = 0;
-let time = 60
-function incress(){
-if(time > 0){
-count++;
-h.textContent = count;
-};
-};
-function timmer(){
-time--;
-if (time > 0){
-setTimeout(timmer,1000)
-}
-else { h.textContent = `Game Over your Score is ${count}`}
-};
-timmer();
+let points = 0;
+let time = 60;
+let numbers = [0,1,2,3,4,5,6,7,8,9];
+let operators = ["+","-","*","/"];
+function movetime(){
+    setTimeout(movetime,1000)
+    time--
+    }
+function submit(){
+let num1 = numbers[Math.floor(Math.random() * numbers.length)];
+let operator = operators[Math.random() * operators.length)];
+let num2 = numbers[Math.floor(Math.random() * numbers.length)];
+let sum = num1 operator num2
+h.textContent = `${sum}`
+if(answer && time > 0){
+    points++
+    h.textContent = `correct ${points}`
+    }
+else{
+    points--
+       h.textContent = `wrong ${points}`
+    }
+};  
