@@ -6,7 +6,7 @@ button.style.touchAction = "manipulation";
 let points = 0;
 let time = 60;
 let answer;
-let numbers = Array.from({length:9}, (_,i)=> i +1);
+let numbers = Array.from({length:90}, (_,i)=> i +1);
 let operators = ["+","-","*"];
 function movetime(){
     timmer.textContent = `${time}`
