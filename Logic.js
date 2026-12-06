@@ -4,7 +4,7 @@ const input = document.querySelector("input");
 button.style.touchAction = "manipulation";
 let points = 0;
 let time = 60;
-let numbers = [Array.from({length:9}, (_,i)=> i +1);
+let numbers = Array.from({length:9}, (_,i)=> i +1);
 let operators = ["+","-","*","/"];
 function movetime(){
     setTimeout(movetime,1000)
