@@ -48,7 +48,7 @@ else{
        h.textContent = `wrong ${points}`
     }
     question()
-    input.value = {};
+    input.value = "";
 };  
     movetime()
     question()
