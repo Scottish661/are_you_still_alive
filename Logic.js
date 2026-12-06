@@ -10,7 +10,7 @@ function movetime(){
     setTimeout(movetime,1000)
     time--
     }
-function submit(){
+function qustion(){
 let num1 = numbers[Math.floor(Math.random() * numbers.length)];
 let operator = operators[Math.floor(Math.random() * operators.length)];
 let num2 = numbers[Math.floor(Math.random() * numbers.length)];
@@ -28,6 +28,10 @@ else if(operator ==="-"){
 sum = num1 - num2    
     }
 h.textContent = `${sum}`
+    }
+    movetime()
+    question()
+function submit(){
 if(answer && time > 0){
     points++
     h.textContent = `correct ${points}`
@@ -36,4 +40,5 @@ else{
     points--
        h.textContent = `wrong ${points}`
     }
+    question()
 };  
