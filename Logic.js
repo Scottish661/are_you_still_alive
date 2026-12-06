@@ -44,10 +44,9 @@ if(useranswer  === answer && time > 0){
     }
 else{
     points--
-feedback.textContent += 
-```wrong sum: ${num1} ${operator} ${num2}\
-ncorrect answer: ${answer} | score: ${points}\n```;
-    }
+  feedback.textContent +=
+`wrong sum: ${num1} ${operator} ${num2}\ncorrect answer: ${answer} | score: ${points}\n`;
+}
     question()
     input.value = "";
 };  
