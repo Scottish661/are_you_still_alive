@@ -6,7 +6,7 @@ const feedback = document.querySelector("#feedback")
 let points = 0;
 let time = 60;
 let answer;
-let numbers = Array.from({length:90}, (_,i)=> i +1);
+let numbers = Array.from({length:200}, (_,i)=> i +1);
 let operators = ["+","-","*"];
 let num1, num2, operator;
 function movetime(){
