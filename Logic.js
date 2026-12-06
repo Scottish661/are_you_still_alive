@@ -8,8 +8,15 @@ let time = 60;
 let numbers = Array.from({length:9}, (_,i)=> i +1);
 let operators = ["+","-","*","/"];
 function movetime(){
-    setTimeout(movetime,1000)
+    timer.textContent = `${time}`
+    if(time <= 0){
+    h.textContent = `Game Over Time Over Score ${points}`
+    button.disabled = true;
+    input.disabled = true;
+    return;
+    }
     time--
+    setTimeout(movetime,1000);
     }
 function question(){
 let num1 = numbers[Math.floor(Math.random() * numbers.length)];
@@ -33,14 +40,14 @@ h.textContent = `${sum}`
     movetime()
     question()
 function submit(){
-let answer = input.value;
-if(answer && time > 0){
+let useranswer = Number(input.value);
+if(useranswer  === answer && time > 0){
     points++
     h.textContent = `correct ${points}`
     }
 else{
     points--
-       h.textContent = `wrong or out of time ${points}`
+       h.textContent = `wrong ${points}`
     }
     question()
 };  
