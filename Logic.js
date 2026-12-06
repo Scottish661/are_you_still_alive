@@ -7,7 +7,7 @@ let points = 0;
 let time = 60;
 let answer;
 let numbers = Array.from({length:9}, (_,i)=> i +1);
-let operators = ["+","-","*","/"];
+let operators = ["+","-","*"];
 function movetime(){
     timmer.textContent = `${time}`
     if(time <= 0){
@@ -23,10 +23,7 @@ function question(){
 let num1 = numbers[Math.floor(Math.random() * numbers.length)];
 let operator = operators[Math.floor(Math.random() * operators.length)];
 let num2 = numbers[Math.floor(Math.random() * numbers.length)];
-if(operator === "/"){
-answer = num1 / num2
-    }
-else if(operator ==="+"){
+if(operator ==="+"){
 answer = num1 + num2    
     }
 else if(operator ==="*"){
@@ -35,11 +32,10 @@ answer = num1 * num2
 else if(operator ==="-"){
 answer = num1 - num2    
     }
-h.textContent = `${num1} ${operator} ${num2}
+h.textContent = `${num1} ${operator} ${num2}`
     }
-    movetime()
-    question()
 function submit(){
+if (time <= 0) return;
 let useranswer = Number(input.value);
 if(useranswer  === answer && time > 0){
     points++
@@ -50,4 +46,7 @@ else{
        h.textContent = `wrong ${points}`
     }
     question()
+    input.value = {};
 };  
+    movetime()
+    question()
