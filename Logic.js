@@ -3,8 +3,8 @@ const button = document.querySelector("button");
 const input = document.querySelector("input");
 const timmer = document.querySelector("#timmer");
 button.style.touchAction = "manipulation";
-button.style.display = "block"
-button.style.marginlnline = "auto"
+button.style.display = "block";
+button.style.marginlnline = "auto";
 let points = 0;
 let time = 60;
 let answer;
