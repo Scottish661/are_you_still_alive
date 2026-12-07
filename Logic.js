@@ -1,6 +1,6 @@
-const h = document.queryselector(#h);
-const input = document.queryselector(#input);
-const timmer = document.querysellector(#timmer);
+const h = document.querySelector("#h");
+const input = document.querySelector("#input");
+const timmer = document.querySelector("#timmer");
 let time = 60;
 let numbers = [];
 for(let i = 1; i <= 200; i++){
