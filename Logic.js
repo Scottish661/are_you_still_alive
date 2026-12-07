@@ -15,8 +15,9 @@ setTimeout(timemove,1000)
     }
 timemove()
 function submit(){
+let user = Number(input.value)
 let rightAnswer = Math.floor(Math.random * numbers.length);
-if(input.value === rightAnswer){
+if(user === rightAnswer){
 h.textContent = "correct"
     }
 else{
