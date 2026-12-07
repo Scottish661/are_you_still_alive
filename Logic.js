@@ -1,10 +1,18 @@
 const h = document.queryselector(#h);
 const input = document.queryselector(#input);
+const timmer = document.wuerysellector(#timmer);
 let time = 60;
 let numbers = [];
 for(let i = 1; i <= 200; i++){
 numbers.push(i)
 }
+function timemove(){
+    if(time > 0){
+time--;
+setTimeout(timemove,1000)
+    }
+    }
+timemove()
 function submit(){
 let rightAnswer = Math.floor(Math.random * numbers.length);
 if(input.value === rightAnswer){
