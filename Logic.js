@@ -19,6 +19,11 @@ function submit(){
 let user = Number(input.value)
 if(user === rightAnswer){
 h.textContent = "correct"
+function infiniteTime(){
+time = 60
+requestAnimationFrame(infiniteTime)
+    }
+infiniteTime()
     }
 else{
     h.textContent = "WRONG!"
