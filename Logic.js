@@ -14,6 +14,11 @@ time--;
 timmer.textContent = `${time}`
 setTimeout(timemove,1000)
     }
+    else {
+    button.disabled = true;
+    input.disabled = true;
+      h.textContent = `GameOver!!!!! ${time}`
+        }
     }
 let rightAnswer = numbers[Math.floor(Math.random()* numbers.length)];
 timemove()
