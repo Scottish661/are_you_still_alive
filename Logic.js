@@ -13,10 +13,10 @@ timmer.textContent = `${time}`
 setTimeout(timemove,1000)
     }
     }
+let rightAnswer = numbers[Math.floor(Math.random()* numbers.length)];
 timemove()
 function submit(){
 let user = Number(input.value)
-let rightAnswer = Math.floor(Math.random * numbers.length);
 if(user === rightAnswer){
 h.textContent = "correct"
     }
