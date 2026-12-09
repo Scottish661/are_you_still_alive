@@ -3,11 +3,12 @@ const input = document.querySelector("#input");
 const timmer = document.querySelector("#timmer");
 let time = 60;
 let numbers = [];
+let stopTime = false
 for(let i = 1; i <= 200; i++){
 numbers.push(i)
 }
 function timemove(){
-    if(time > 0){
+    if(time > 0 && stopTime === false){
 time--;
 timmer.textContent = `${time}`
 setTimeout(timemove,1000)
@@ -18,14 +19,14 @@ timemove()
 function submit(){
 let user = Number(input.value)
 if(user === rightAnswer){
+button.disabled = true;
+input.disabled = true;
 h.textContent = "correct"
-function infiniteTime(){
 time = 60
-requestAnimationFrame(infiniteTime)
-    }
-infiniteTime()
+stopTime = true
+timmer.textContent = `${time}`
     }
 else{
-    h.textContent = "WRONG!"
+    h.textContent = `WRONG! ${time}`
     }
 }
