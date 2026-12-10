@@ -14,7 +14,7 @@ Scissors: "Paper"
 }
 const play = (choice) >= {
 const cm = option
-if (rules.includes[cm] === choice){
+if (cm.includes(rules) === choice){
 score.Wins++
 }
 else if (cm === choice){
