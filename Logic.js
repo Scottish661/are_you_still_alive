@@ -11,7 +11,7 @@ Rock: "Scissors",
 Paper: "Rock",
 Scissors: "Paper"
 }
-const play = (choice) => {
+const play = choice => {
 const cm = RPS[Math.floor(Math.random() * RPS.length)];
 if (rules[choice] === cm){
 score.Wins++
