@@ -22,11 +22,10 @@ score.Ties++
     else{
         score.Loses++
 }
-JSON.stringify(score)
-localStorage.setItem("score","score")
+localStorage.setItem("score",JSON.stringify(score))
 }
 for(let i=0; i < RPS.length; i++){
-button.body.innerHTML = `
+button.innerHTML += `
 <button onclick="play(choice)"> ${i} </button>
 `
 }
