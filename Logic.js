@@ -2,7 +2,7 @@ const h = document.querySelector("#h");
 const button = document.querySelector("#button");
 const RPS = ["Rock","Paper","Scissors"];
 const option = RPS[Math.floor(Math.random() * RPS.length)];
-const score = JSON.parse(score)|| {
+const score = JSON.parse(localStorage.getItem("score"))|| {
 Wins: 0,
 Ties: 0,
 Loses: 0
@@ -25,7 +25,6 @@ score.Ties++
 }
 JSON.stringify(score)
 localStorage.setItem("score","score")
-localStorage.getItem("score")
 }
 for(let i=0; i < RPS.length; i++){
 button.body.innerHTML = `
