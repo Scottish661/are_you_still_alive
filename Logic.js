@@ -26,6 +26,6 @@ localStorage.setItem("score",JSON.stringify(score))
 }
 for(let i=0; i < RPS.length; i++){
 button.innerHTML += `
-<button onclick="play(RPS[i])"> ${i} </button>
+<button onclick="play('${RPS[i]}')"> ${i} </button>
 `
 }
