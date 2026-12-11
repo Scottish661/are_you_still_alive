@@ -13,15 +13,11 @@ Scissors: "Paper"
 }
 const play = choice => {
 const cm = RPS[Math.floor(Math.random() * RPS.length)];
-if (rules[choice] === cm){
-score.Wins++
-}
-else if (cm === choice){
-score.Ties++
-    }
-    else{
-        score.Loses++
-}
+rules[choice] === cm?
+    score.Wins++:
+cm === choice?
+    score.Ties++:
+    score.Loses++
 localStorage.setItem("score",JSON.stringify(score))
 }
 for(let i=0; i < RPS.length; i++){
