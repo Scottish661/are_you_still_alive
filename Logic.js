@@ -1,27 +1,10 @@
 const h = document.querySelector("#h");
 const button = document.querySelector("#button");
 const RPS = ["Rock","Paper","Scissors"];
-const score = JSON.parse(localStorage.getItem("score"))|| {
-Wins: 0,
-Ties: 0,
-Loses: 0
-};
-const rules = {
-Rock: "Scissors",
-Paper: "Rock",
-Scissors: "Paper"
-}
+const score = JSON.parse(localStorage.getItem("score"))|| {Wins: 0,Ties: 0,Loses: 0};
+const rules = {Rock: "Scissors",Paper: "Rock",Scissors: "Paper"}
 const play = choice => {
 const cm = RPS[Math.floor(Math.random() * RPS.length)];
-rules[choice] === cm?
-    score.Wins++:
-cm === choice?
-    score.Ties++:
-    score.Loses++
-localStorage.setItem("score",JSON.stringify(score))
-}
-for(let i=0; i < RPS.length; i++){
-button.innerHTML += `
-<button onclick="play('${RPS[i]}')"> ${i} </button>
-`
-}
+rules[choice] === cm? score.Wins++:cm === choice? score.Ties++:score.Loses++
+localStorage.setItem("score",JSON.stringify(score))}
+for(let i=0; i < RPS.length; i++){button.innerHTML += `<button onclick="play('${RPS[i]}')"> ${i} </button>`}
