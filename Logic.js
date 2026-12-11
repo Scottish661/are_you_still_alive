@@ -5,6 +5,6 @@ const score = JSON.parse(localStorage.getItem("score"))|| {Wins: 0,Ties: 0,Loses
 const rules = {Rock: "Scissors",Paper: "Rock",Scissors: "Paper"}
 const play = choice => {
 const cm = RPS[Math.floor(Math.random() * RPS.length)];
-rules[choice] === cm? score.Wins++:cm === choice? score.Ties++:score.Loses++
+rules[choice] === cm? r = "Wins":cm === choice? r = "Ties": r = "Loses" score.[result]++
 localStorage.setItem("score",JSON.stringify(score))}
 RPS.forEach(i => button.innerHTML += `<button onclick="play('${i}')">${i}</button>`);
