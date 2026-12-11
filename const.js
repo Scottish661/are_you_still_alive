@@ -1,5 +1,0 @@
-const h = document.querySelector("#h");
-const button = document.querySelector("#button");
-const RPS = ["Rock","Paper","Scissors"];
-const score = JSON.parse(localStorage.getItem("score"))|| {Wins: 0,Ties: 0,Loses: 0};
-const rules = {Rock: "Scissors",Paper: "Rock",Scissors: "Paper"}
