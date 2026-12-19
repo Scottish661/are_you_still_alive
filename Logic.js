@@ -1,10 +1,8 @@
-const $ = id => document.qurySelector(id)
-$("#h")
-function add(){
-fetch("https://the-backend.wasmer.app/add",{
-method: "POST"
-})
-res.write(info <= {
-h.textContent = info;
-}
+const $ = id => document.querySelector(id);
+const h = $("#h");
+async function add(){
+const get = await fetch("https://the-backend.wasmer.app/add",{
+method: "POST"})
+const info = await get.json();
+h.textContent = info.count;
 }
