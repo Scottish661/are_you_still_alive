@@ -1,4 +1,4 @@
-const $ = id =< document.qurySelector(id)
+const $ = id => document.qurySelector(id)
 $("#h")
 function add(){
 fetch("https://the-backend.wasmer.app/add"{
